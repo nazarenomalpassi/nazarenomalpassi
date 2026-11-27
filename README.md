@@ -1,45 +1,75 @@
-# Hola, soy Nazareno Malpassi
+<p align="center">
+  <img src="assets/banner.png" alt="Nazareno Malpassi, desarrollador full stack. Ganador del track de IA en HackaTwin 2026." width="100%">
+</p>
 
-### Desarrollo web · Sistemas de gestión · E-commerce
+# Nazareno Malpassi
 
-Soy estudiante avanzado de la **Tecnicatura Universitaria en Programación de UTN San Nicolás**, en modalidad a distancia. Vivo en Córdoba, Argentina, y desarrollo aplicaciones web para resolver necesidades concretas de comercios.
+**Desarrollador Full Stack Jr.** · Córdoba, Argentina
 
-Trabajo con **React, Next.js, TypeScript y PostgreSQL**, junto con Tailwind CSS y Supabase. Integro herramientas de IA como apoyo al desarrollo y a la iteración de funcionalidades.
+Tengo tres aplicaciones en producción para comercios y un proyecto ganador del track de IA en HackaTwin 2026. Trabajo con TypeScript, React, Next.js, Node.js y PostgreSQL, con pruebas automatizadas, integración continua y asistentes de IA en todo el ciclo de desarrollo.
 
-**Ganador del track de IA en HackaTwin** (Buenos Aires, noviembre de 2026) con [Tratunex](https://github.com/tomasgastaldi9-bit/Tratunex), un agente de compras para pymes desarrollado en equipo.
+Hoy formo parte del equipo de desarrollo de [hecho.](https://hecho.studio), un estudio de software a medida en Córdoba. **Busco mi primer puesto como desarrollador full stack o backend junior**, remoto o en Córdoba.
 
-[LinkedIn](https://www.linkedin.com/in/nazareno-malpassi-8813bb1bb/) · [Tienda CheTech](https://chetech-tienda.vercel.app/) · [Tienda Morita Bebés](https://morita-bebes.vercel.app/tienda)
+[LinkedIn](https://www.linkedin.com/in/nazareno-malpassi-8813bb1bb/) · [Tienda CheTech](https://chetechstore.com) · [Tienda Morita Bebés](https://morita-bebes.vercel.app/tienda)
 
----
+## Proyectos
 
-## Proyectos destacados
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/tomasgastaldi9-bit/Tratunex"><img src="assets/tratunex.jpg" alt="Tratunex: comparador de cotizaciones"></a>
+      <h3>Tratunex · Agente de compras con IA</h3>
+      <p><b>Ganador del track de IA en HackaTwin 2026</b> (Twin, Buenos Aires). Busca proveedores, los llama por teléfono para pedir cotización, compara las ofertas con IA y paga en pesos digitales (ARGt). Lo construimos en 12 horas, en un equipo de 4.</p>
+      <p><b>Mi parte:</b> módulo de proveedores, comparador de cotizaciones y órdenes de compra. 7 pull requests con 9 rutas de API en Next.js, modelo de datos y funciones en PostgreSQL (Supabase), interfaz en React y 168 pruebas en Vitest.</p>
+      <p><a href="https://github.com/tomasgastaldi9-bit/Tratunex">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nazarenomalpassi/chetech-admin"><img src="assets/chetech-gestion.jpg" alt="CheTech: ingreso al sistema de gestión"></a>
+      <h3>CheTech · Sistema de gestión</h3>
+      <p><b>En producción.</b> Lo usa a diario un taller técnico y local de tecnología para reparaciones, ventas, stock, caja, gastos, sueldos y comprobantes.</p>
+      <p>86 migraciones SQL con seguridad por fila (RLS), facturación electrónica contra los web services de ARCA (en homologación), comprobantes en PDF, etiquetas con QR y más de 1.400 pruebas automatizadas con CI en GitHub Actions. Lo migré de Vercel a Railway, con Supabase autoalojado sobre PostgreSQL 17.</p>
+      <p><a href="https://github.com/nazarenomalpassi/chetech-admin">Código</a> · <a href="https://gestion.chetechstore.com">gestion.chetechstore.com</a> (acceso con cuenta)</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://chetechstore.com"><img src="assets/chetech-tienda.jpg" alt="CheTech: tienda online en computadora y celular"></a>
+      <h3>CheTech · Tienda online</h3>
+      <p><b>En producción.</b> Catálogo, carrito, cuentas de clientes, pedidos por WhatsApp y seguimiento de reparaciones conectado al sistema de gestión.</p>
+      <p>SEO técnico (sitemap, datos estructurados y feeds de productos) y pruebas de punta a punta y de accesibilidad con Playwright y axe. Desplegada en Railway con dominio propio.</p>
+      <p><a href="https://github.com/nazarenomalpassi/chetech-tienda">Código</a> · <a href="https://chetechstore.com">chetechstore.com</a> · <a href="projects/chetech-tienda.md">Caso</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://morita-bebes.vercel.app/tienda"><img src="assets/morita-bebes.jpg" alt="Morita Bebés: tienda online en computadora y celular"></a>
+      <h3>Morita Bebés · Gestión y tienda</h3>
+      <p><b>En producción.</b> Gestión del comercio (inventario, ventas, compras y reportes) y tienda minorista y mayorista en una sola aplicación.</p>
+      <p>48 migraciones SQL, pruebas SQL sobre Supabase local en Docker, pruebas con Vitest y una auditoría de punta a punta con Playwright y axe.</p>
+      <p><a href="https://github.com/nazarenomalpassi/morita-bebes">Código</a> · <a href="https://morita-bebes.vercel.app/tienda">Ver tienda</a> · <a href="projects/morita-bebes.md">Caso</a></p>
+    </td>
+  </tr>
+</table>
 
-| Proyecto | Qué resuelve | Explorar |
-| --- | --- | --- |
-| **Tratunex · Hackathon (equipo de 4)** | Agente de compras para pymes: busca proveedores, los llama para cotizar, compara las ofertas con IA y paga en ARGt. Desarrollé proveedores, el comparador de cotizaciones y las órdenes de compra. | [Código](https://github.com/tomasgastaldi9-bit/Tratunex) |
-| **CheTech · Gestión comercial** | Productos, stock, ventas, gastos y reparaciones para un comercio de tecnología. | [Código y documentación](https://github.com/nazarenomalpassi/chetech-admin) |
-| **CheTech · Tienda online** | Catálogo de tecnología, búsqueda, carrito y pedidos por WhatsApp. | [Código](https://github.com/nazarenomalpassi/chetech-tienda) · [Ver tienda](https://chetech-tienda.vercel.app/) |
-| **Morita Bebés · Gestión y tienda** | Operación del comercio y catálogo minorista/mayorista conectados en una aplicación web. | [Código](https://github.com/nazarenomalpassi/morita-bebes) · [Ver tienda](https://morita-bebes.vercel.app/tienda) |
+## Cómo trabajo
 
-### Tecnologías que utilizo
+Especificación, plan, pull request, pruebas, CI y deploy. Uso agentes de código (Claude Code) en todo el ciclo y reviso cada cambio antes de integrarlo.
 
-- **Interfaces:** React, Next.js, TypeScript y Tailwind CSS.
-- **Datos y servicios:** PostgreSQL, SQL y Supabase.
-- **Calidad:** Vitest y Playwright.
-- **Herramientas:** Git, GitHub y Vercel.
-- **Formación:** Python, programación orientada a objetos y bases de datos.
+## Stack
 
-## Formación y práctica
+- **Lenguajes:** TypeScript, JavaScript y SQL (PL/pgSQL). Python y Java en la formación académica.
+- **Frontend:** React, Next.js (App Router), Tailwind CSS, shadcn/ui, React Hook Form y Zod.
+- **Backend y datos:** Node.js, Next.js (Route Handlers y Server Actions), API REST, PostgreSQL y Supabase.
+- **Calidad y entrega:** Vitest, Testing Library, Playwright, GitHub Actions, Git con pull requests, Railway, Vercel y Docker.
+- **IA en el desarrollo:** Claude Code y agentes de código, con especificaciones, revisión de cada cambio y pruebas.
+- **En formación:** NestJS, MongoDB, AWS (ECS, S3, SQS) y Kubernetes.
 
-Comencé la carrera en **2025**. Tengo promocionadas todas las materias de primer año y del primer cuatrimestre de segundo año.
+## Formación
 
-- [Programación I · Prácticas en Python](https://github.com/nazarenomalpassi/UTN-TUPaD-P1)
-- [Trabajo integrador · Ordenamiento y búsqueda](https://github.com/nazarenomalpassi/TPIPROGRAMACI-N)
+- **Tecnicatura Universitaria en Programación.** UTN, Facultad Regional San Nicolás (a distancia), 2025 – actualidad. Todas las materias promocionadas.
+- **Ingeniería en Sistemas de Información.** UTN, Facultad Regional Córdoba. Cursada hasta 3.er año.
+- **Idiomas:** español nativo e inglés intermedio.
 
-Me interesa seguir construyendo productos, participar en hackathons y colaborar con personas con quienes aprender en equipo.
+Prácticas de la carrera: [Programación I en Python](https://github.com/nazarenomalpassi/UTN-TUPaD-P1) · [Trabajo integrador de ordenamiento y búsqueda](https://github.com/nazarenomalpassi/TPIPROGRAMACI-N)
 
-## Conectemos
+## Contacto
 
-Estoy abierto a colaborar en proyectos y a oportunidades de desarrollo web acordes a mi etapa de formación.
-
-[Encontrame en LinkedIn](https://www.linkedin.com/in/nazareno-malpassi-8813bb1bb/)
+Si tu equipo busca un desarrollador full stack o backend junior, escribime por [LinkedIn](https://www.linkedin.com/in/nazareno-malpassi-8813bb1bb/).
