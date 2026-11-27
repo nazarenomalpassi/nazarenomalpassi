@@ -21,7 +21,7 @@ Hoy formo parte del equipo de desarrollo de [hecho.](https://hecho.studio), un e
       <h3>Tratunex · Agente de compras con IA</h3>
       <p><b>Ganador del track de IA en HackaTwin 2026</b> (Twin, Buenos Aires). Busca proveedores, los llama por teléfono para pedir cotización, compara las ofertas con IA y paga en pesos digitales (ARGt). Lo construimos en 12 horas, en un equipo de 4.</p>
       <p><b>Mi parte:</b> módulo de proveedores, comparador de cotizaciones y órdenes de compra. 7 pull requests con 9 rutas de API en Next.js, modelo de datos y funciones en PostgreSQL (Supabase), interfaz en React y 168 pruebas en Vitest.</p>
-      <p><a href="https://github.com/tomasgastaldi9-bit/Tratunex">Código</a></p>
+      <p><a href="https://github.com/tomasgastaldi9-bit/Tratunex">Repo del equipo</a> · <a href="https://github.com/tomasgastaldi9-bit/Tratunex/pulls?q=is%3Apr+author%3Anazarenomalpassi+is%3Amerged">Mis 7 pull requests</a> · <a href="https://tratunex-mvp.vercel.app">Demo</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/nazarenomalpassi/chetech-admin"><img src="assets/chetech-gestion.jpg" alt="CheTech: ingreso al sistema de gestión"></a>
